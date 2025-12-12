@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large output files)
+data/processed/*
+data/raw/*.npy
+data/raw/*.txt
+data/raw/*.tsv
+
+# Keep these tracked:
+!data/raw/populations.txt
+!data/raw/sample_populations.tsv
