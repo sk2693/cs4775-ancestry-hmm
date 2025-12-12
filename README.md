@@ -12,9 +12,9 @@ We also benchmark our local ancestry results against global ancestry estimates f
 
 - `data/raw/` – raw 1000 Genomes and GWAS inputs
 - `data/processed/` – filtered VCFs, allele frequency tables, etc.
-- `src/` – preprocessing, HMM implementation, risk analysis, plotting
+- `src/` – preprocessing, HMM implementation, risk analysis, plotting scripts 
 - `results/` – figures and tables for the final report
-- `notebooks/` – exploratory analysis (optional)
+- `01_hmm_local_ancestry.ipynb` 
 - `requirements.txt` – Python dependencies
 
 ## Environment Setup
